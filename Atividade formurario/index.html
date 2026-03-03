@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="img/Ferrari.png"> 
+    <title>Cadastro Ferrari</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-image: url(img/teste.png);
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            color: #ffffff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .container {
+            background-color: #000000cd;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            max-width: 400px;
+            width: 100%;
+        }
+        h1 {
+            font-size: 24px;
+            margin-bottom: 20px;
+            color: #f10a3e; /* Cor Ferrari */
+            text-align: center;
+        }
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 12px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        button {
+            background-color: #f10a3e; /* Cor Ferrari */
+            color: #fff;
+            border: none;
+            padding: 12px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        button:hover {
+            background-color: #e50934; /* Cor Ferrari mais escura */
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Cadastro Ferrari</h1>
+        <form action="/submit" method="post">
+            <div class="form-group">
+                <label for="nome">Nome Completo:</label>
+                <input type="text" id="nome" name="nome" required>
+            </div>
+
+            <div class="form-group">
+                <label for="nome">CPF:</label>
+                <input type="text" id="nome" name="CPF" required>
+            </div>
+
+            <div class="form-group">
+                <label for="nome">País de origem</label>
+                <select id="modelo" name="modelo" required>
+                    <option value="Albânia">Albânia</option>
+                    <option value="Alemanha">Alemanha</option>
+                    <option value="Andorra">Andorra</option>
+                    <option value="Antígua e Barbuda">Antígua e Barbuda</option>
+                    <option value="Argentina">Argentina</option>
+                    <option value="Armênia">Armênia</option>
+                    <option value="Áustria">Áustria</option>
+                    <option value="Azerbaijão">Azerbaijão</option>
+                    <option value="Bahamas">Bahamas</option>
+                    <option value="Barbados">Barbados</option>
+                    <option value="Bélgica">Bélgica</option>
+                    <option value="Belize">Belize</option>
+                    <option value="Bósnia e Herzegovina">Bósnia e Herzegovina</option>
+                    <option value="Brasil">Brasil</option>
+                    <option value="Bulgária">Bulgária</option>
+                    <option value="Canadá">Canadá</option>
+                    <option value="Chile">Chile</option>
+                    <option value="Colômbia">Colômbia</option>
+                    <option value="Costa Rica">Costa Rica</option>
+                    <option value="Croácia">Croácia</option>
+                    <option value="Cuba">Cuba</option>
+                    <option value="Dinamarca">Dinamarca</option>
+                    <option value="Dominica">Dominica</option>
+                    <option value="El Salvador">El Salvador</option>
+                    <option value="Equador">Equador</option>
+                    <option value="Eslováquia">Eslováquia</option>
+                    <option value="Eslovênia">Eslovênia</option>
+                    <option value="Espanha">Espanha</option>
+                    <option value="Estados Unidos">Estados Unidos</option>
+                    <option value="Estônia">Estônia</option>
+                    <option value="Finlândia">Finlândia</option>
+                    <option value="França">França</option>
+                    <option value="Geórgia">Geórgia</option>
+                    <option value="Granada">Granada</option>
+                    <option value="Grécia">Grécia</option>
+                    <option value="Guatemala">Guatemala</option>
+                    <option value="Guiana">Guiana</option>
+                    <option value="Haiti">Haiti</option>
+                    <option value="Holanda">Holanda</option>
+                    <option value="Honduras">Honduras</option>
+                    <option value="Hungria">Hungria</option>
+                    <option value="Irlanda">Irlanda</option>
+                    <option value="Islândia">Islândia</option>
+                    <option value="Itália">Itália</option>
+                    <option value="Jamaica">Jamaica</option>
+                    <option value="Kosovo">Kosovo</option>
+                    <option value="Letônia">Letônia</option>
+                    <option value="Liechtenstein">Liechtenstein</option>
+                    <option value="Lituânia">Lituânia</option>
+                    <option value="Luxemburgo">Luxemburgo</option>
+                    <option value="Macedônia do Norte">Macedônia do Norte</option>
+                    <option value="Malta">Malta</option>
+                    <option value="México">México</option>
+                    <option value="Moldávia">Moldávia</option>
+                    <option value="Mônaco">Mônaco</option>
+                    <option value="Montenegro">Montenegro</option>
+                    <option value="Nicarágua">Nicarágua</option>
+                    <option value="Noruega">Noruega</option>
+                    <option value="Panamá">Panamá</option>
+                    <option value="Paraguai">Paraguai</option>
+                    <option value="Peru">Peru</option>
+                    <option value="Polônia">Polônia</option>
+                    <option value="Portugal">Portugal</option>
+                    <option value="Reino Unido">Reino Unido</option>
+                    <option value="República Tcheca">República Tcheca</option>
+                    <option value="Romênia">Romênia</option>
+                    <option value="Rússia">Rússia</option>
+                    <option value="San Marino">San Marino</option>
+                    <option value="Santa Lúcia">Santa Lúcia</option>
+                    <option value="São Cristóvão e Nevis">São Cristóvão e Nevis</option>
+                    <option value="São Vicente e Granadinas">São Vicente e Granadinas</option>
+                    <option value="Sérvia">Sérvia</option>
+                    <option value="Suécia">Suécia</option>
+                    <option value="Suíça">Suíça</option>
+                    <option value="Suriname">Suriname</option>
+                    <option value="Trinidad e Tobago">Trinidad e Tobago</option>
+                    <option value="Ucrânia">Ucrânia</option>
+                    <option value="Uruguai">Uruguai</option>
+                    <option value="Vaticano">Vaticano</option>
+                    <option value="Venezuela">Venezuela</option>
+                </select>
+                 </div>
+
+            <div class="form-group">
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="telefone">Telefone:</label>
+                <input type="tel" id="telefone" name="telefone" required>
+            </div>
+
+            <div class="form-group">
+                <label for="data-nascimento">Data de Nascimento:</label>
+                <input type="date" id="data-nascimento" name="data-nascimento" required>
+            </div>
+
+            <div class="form-group">
+                <label for="modelo">Modelos disponíveis:</label>
+                <select id="modelo" name="modelo" required>
+                    <option value="Ferrari 296 GTB">Ferrari 296 GTB</option>
+                    <option value="Ferrari 296 GTS">Ferrari 296 GTS</option>
+                    <option value="Ferrari 812 Competizione">Ferrari 812 Competizione</option>
+                    <option value="Ferrari 812 Competizione A">Ferrari 812 Competizione A</option>
+                    <option value="Ferrari 812 GTS">Ferrari 812 GTS</option>
+                    <option value="Ferrari Daytona SP3">Ferrari Daytona SP3</option>
+                    <option value="Ferrari Monza SP1">Ferrari Monza SP1</option>
+                    <option value="Ferrari Monza SP2">Ferrari Monza SP2</option>
+                    <option value="Ferrari Roma">Ferrari Roma</option>
+                    <option value="Ferrari Roma Spider">Ferrari Roma Spider</option>
+                    <option value="Ferrari SF90 Spider">Ferrari SF90 Spider</option>
+                    <option value="Ferrari SF90 Stradale">Ferrari SF90 Stradale</option>
+                    <option value="Ferrari SF90 XX Spider">Ferrari SF90 XX Spider</option>
+                    <option value="Ferrari SF90 XX Stradale">Ferrari SF90 XX Stradale</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="modelo">Cores disponíveis:</label> 
+                <select id="modelo" name="modelo" required>
+                    <option value="Vermelho clássico">Vermelho clássico</option>
+                    <option value="Rosso Corsa">Rosso Corsa</option>
+                    <option value="Rosso Scuderia">Rosso Scuderia</option>
+                    <option value="Rosso Fiorano">Rosso Fiorano</option>
+                    <option value="Rosso Mugello">Rosso Mugello</option>
+                    <option value="Azul clássico">Azul clássico</option>
+                    <option value="Blu Pozzi">Blu Pozzi</option>
+                    <option value="Blu Tour de France">Blu Tour de France</option>
+                    <option value="Blu Abu Dhabi">Blu Abu Dhabi</option>
+                    <option value="Branco clássico">Branco clássico</option>
+                    <option value="Bianco Avus">Bianco Avus</option>
+                    <option value="Bianco Cervino">Bianco Cervino</option>
+                    <option value="Cinza clássico">Cinza clássico</option>
+                    <option value="Grigio Alloy">Grigio Alloy</option>
+                    <option value="Grigio Silverstone">Grigio Silverstone</option>
+                    <option value="Amarelo clássico">Amarelo clássico</option>
+                    <option value="Giallo Modena">Giallo Modena</option>
+                    <option value="Verde clássico">Verde clássico</option>
+                    <option value="Verde British">Verde British</option>
+                    <option value="Verde Zeltweg">Verde Zeltweg</option>
+                </select>
+                </div>
+
+
+            <div class="form-group">
+                <label for="mensagem">Mensagem:</label>
+                <textarea id="mensagem" name="mensagem" rows="4" placeholder="Deixe sua mensagem aqui..."></textarea>
+            </div>
+
+            <div class="form-group">
+                <button><a href="Agradecimento.html" class="btn-link"><font color="whi">Enviar</button>                
+                <button type="reset">Limpar</button>
+                <button type="button">Nada Faz</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>
